@@ -6,7 +6,7 @@ Un diététicien numérique gratuit : calories, macronutriments et menus personn
 
 **[Ouvrir l’application →](https://chiuta.github.io/farfuria/)**
 
-_Version : 1.1 · Dernière mise à jour : 2026-11-28_
+_Version : 1.1.3 · Dernière mise à jour : 2026-11-20_
 
 ## Fonctionnalités
 
@@ -40,11 +40,10 @@ Outil éducatif — **pas un avis médical**. Il ne pose pas de diagnostic et ne
 - [WCRF – Red and processed meat](https://www.wcrf.org/research-policy/evidence-for-our-recommendations/limit-red-processed-meat/)
 - [ESPEN – Geriatric nutrition (Volkert et al., 2019)](https://pubmed.ncbi.nlm.nih.gov/30005900/)
 - [Academy of Nutrition and Dietetics – Vegetarian diets (2016)](https://pubmed.ncbi.nlm.nih.gov/27886704/)
-- [Bogdan Târziu (BT FIT) – public recipe ideas, adapted](https://bogdantirziu.ro/blog/)
 
 ## Méthode et limites
 
-Les besoins énergétiques utilisent Mifflin–St Jeor × facteur d’activité ; les protéines par kg selon l’objectif et l’activité ; les menus sont assemblés à partir de modèles fixes sur une base de 66 aliments puis ajustés à l’objectif. Les valeurs sont des estimations et ne remplacent pas une évaluation individuelle.
+Les besoins énergétiques utilisent Mifflin–St Jeor × facteur d’activité ; les protéines par kg selon l’objectif et l’activité ; les menus sont assemblés à partir de modèles fixes sur une base de 61 aliments puis ajustés à l’objectif. Les valeurs sont des estimations et ne remplacent pas une évaluation individuelle.
 
 ## Soutien
 
