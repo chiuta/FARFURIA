@@ -6,7 +6,7 @@ Ein kostenloser digitaler Diätassistent: personalisierte Kalorien-, Makro- und 
 
 **[App öffnen →](https://chiuta.github.io/farfuria/)**
 
-_Version: 1.1.3 · Letzte Aktualisierung: 2026-11-20_
+_Version: 1.1 · Letzte Aktualisierung: 2026-11-28_
 
 ## Funktionen
 
@@ -40,10 +40,11 @@ Bildungswerkzeug — **keine medizinische Beratung**. Es stellt keine Diagnosen 
 - [WCRF – Red and processed meat](https://www.wcrf.org/research-policy/evidence-for-our-recommendations/limit-red-processed-meat/)
 - [ESPEN – Geriatric nutrition (Volkert et al., 2019)](https://pubmed.ncbi.nlm.nih.gov/30005900/)
 - [Academy of Nutrition and Dietetics – Vegetarian diets (2016)](https://pubmed.ncbi.nlm.nih.gov/27886704/)
+- [Bogdan Târziu (BT FIT) – public recipe ideas, adapted](https://bogdantirziu.ro/blog/)
 
 ## Methode und Grenzen
 
-Der Energiebedarf nutzt Mifflin–St Jeor × Aktivitätsfaktor; Protein pro kg je nach Ziel und Aktivität; Speisepläne werden aus festen Vorlagen über eine Datenbank mit 61 Lebensmitteln zusammengesetzt und auf das Ziel skaliert. Die Werte sind Schätzungen und ersetzen keine individuelle Beurteilung.
+Der Energiebedarf nutzt Mifflin–St Jeor × Aktivitätsfaktor; Protein pro kg je nach Ziel und Aktivität; Speisepläne werden aus festen Vorlagen über eine Datenbank mit 66 Lebensmitteln zusammengesetzt und auf das Ziel skaliert. Die Werte sind Schätzungen und ersetzen keine individuelle Beurteilung.
 
 ## Unterstützung
 

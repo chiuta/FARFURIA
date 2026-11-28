@@ -6,7 +6,7 @@ Dietetician digital gratuit: recomandări personalizate de calorii, macronutrien
 
 **[Deschide aplicația →](https://chiuta.github.io/farfuria/)**
 
-_Versiune: 1.1.3 · Ultima actualizare: 2026-11-20_
+_Versiune: 1.1 · Ultima actualizare: 2026-11-28_
 
 ## Funcții
 
@@ -40,10 +40,11 @@ Instrument educativ — **nu este sfat medical**. Nu diagnostichează și nu tra
 - [WCRF – Red and processed meat](https://www.wcrf.org/research-policy/evidence-for-our-recommendations/limit-red-processed-meat/)
 - [ESPEN – Geriatric nutrition (Volkert et al., 2019)](https://pubmed.ncbi.nlm.nih.gov/30005900/)
 - [Academy of Nutrition and Dietetics – Vegetarian diets (2016)](https://pubmed.ncbi.nlm.nih.gov/27886704/)
+- [Bogdan Târziu (BT FIT) – public recipe ideas, adapted](https://bogdantirziu.ro/blog/)
 
 ## Metodă și limite
 
-Necesarul energetic folosește Mifflin–St Jeor × factor de activitate; proteinele pe kg în funcție de obiectiv și activitate; meniurile sunt asamblate din șabloane fixe peste o bază de 61 de alimente și scalate la țintă. Valorile sunt estimări și nu înlocuiesc o evaluare individuală.
+Necesarul energetic folosește Mifflin–St Jeor × factor de activitate; proteinele pe kg în funcție de obiectiv și activitate; meniurile sunt asamblate din șabloane fixe peste o bază de 66 de alimente și scalate la țintă. Valorile sunt estimări și nu înlocuiesc o evaluare individuală.
 
 ## Susține proiectul
 

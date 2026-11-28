@@ -6,7 +6,7 @@ Ingyenes digitális dietetikus: személyre szabott kalória-, makrotápanyag- é
 
 **[Alkalmazás megnyitása →](https://chiuta.github.io/farfuria/)**
 
-_Verzió: 1.1.3 · Utolsó frissítés: 2026-11-20_
+_Verzió: 1.1 · Utolsó frissítés: 2026-11-28_
 
 ## Funkciók
 
@@ -40,10 +40,11 @@ Oktatási eszköz — **nem orvosi tanács**. Nem diagnosztizál és nem kezel. 
 - [WCRF – Red and processed meat](https://www.wcrf.org/research-policy/evidence-for-our-recommendations/limit-red-processed-meat/)
 - [ESPEN – Geriatric nutrition (Volkert et al., 2019)](https://pubmed.ncbi.nlm.nih.gov/30005900/)
 - [Academy of Nutrition and Dietetics – Vegetarian diets (2016)](https://pubmed.ncbi.nlm.nih.gov/27886704/)
+- [Bogdan Târziu (BT FIT) – public recipe ideas, adapted](https://bogdantirziu.ro/blog/)
 
 ## Módszer és korlátok
 
-Az energiaszükséglet Mifflin–St Jeor × aktivitási tényező; a fehérje testtömeg-kilogrammonként cél és aktivitás szerint; az étrendek rögzített sablonokból állnak össze egy 61 élelmiszeres adatbázison, és a célhoz vannak igazítva. Az értékek becslések, nem helyettesítik az egyéni vizsgálatot.
+Az energiaszükséglet Mifflin–St Jeor × aktivitási tényező; a fehérje testtömeg-kilogrammonként cél és aktivitás szerint; az étrendek rögzített sablonokból állnak össze egy 66 élelmiszeres adatbázison, és a célhoz vannak igazítva. Az értékek becslések, nem helyettesítik az egyéni vizsgálatot.
 
 ## Támogatás
 

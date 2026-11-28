@@ -6,7 +6,7 @@ A free digital dietitian: personalized calorie, macro and meal-plan guidance bas
 
 **[Open the app →](https://chiuta.github.io/farfuria/)**
 
-_Version: 1.1.3 · Last updated: 2026-11-22_
+_Version: 1.1 · Last updated: 2026-11-28_
 
 ## Features
 
@@ -40,10 +40,11 @@ Educational tool — **not medical advice**. It does not diagnose or treat. Talk
 - [WCRF – Red and processed meat](https://www.wcrf.org/research-policy/evidence-for-our-recommendations/limit-red-processed-meat/)
 - [ESPEN – Geriatric nutrition (Volkert et al., 2019)](https://pubmed.ncbi.nlm.nih.gov/30005900/)
 - [Academy of Nutrition and Dietetics – Vegetarian diets (2016)](https://pubmed.ncbi.nlm.nih.gov/27886704/)
+- [Bogdan Târziu (BT FIT) – public recipe ideas, adapted](https://bogdantirziu.ro/blog/)
 
 ## Method and limits
 
-Energy needs use Mifflin–St Jeor × activity factor; protein per kg by goal and activity; meal plans are assembled from fixed templates over a database of 61 foods and scaled to the target. Values are estimates. The app is not a substitute for individual assessment.
+Energy needs use Mifflin–St Jeor × activity factor; protein per kg by goal and activity; meal plans are assembled from fixed templates over a database of 66 foods and scaled to the target. Values are estimates. The app is not a substitute for individual assessment.
 
 ## Support
 

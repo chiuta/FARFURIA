@@ -6,7 +6,7 @@ Um dietista digital gratuito: calorias, macronutrientes e cardápios personaliza
 
 **[Abrir a aplicação →](https://chiuta.github.io/farfuria/)**
 
-_Versão: 1.1.3 · Última atualização: 2026-11-20_
+_Versão: 1.1 · Última atualização: 2026-11-28_
 
 ## Funcionalidades
 
@@ -40,10 +40,11 @@ Ferramenta educativa — **não é aconselhamento médico**. Não diagnostica ne
 - [WCRF – Red and processed meat](https://www.wcrf.org/research-policy/evidence-for-our-recommendations/limit-red-processed-meat/)
 - [ESPEN – Geriatric nutrition (Volkert et al., 2019)](https://pubmed.ncbi.nlm.nih.gov/30005900/)
 - [Academy of Nutrition and Dietetics – Vegetarian diets (2016)](https://pubmed.ncbi.nlm.nih.gov/27886704/)
+- [Bogdan Târziu (BT FIT) – public recipe ideas, adapted](https://bogdantirziu.ro/blog/)
 
 ## Método e limites
 
-As necessidades energéticas usam Mifflin–St Jeor × fator de atividade; a proteína por kg conforme objetivo e atividade; os cardápios são montados a partir de modelos fixos sobre uma base de 61 alimentos e ajustados à meta. Os valores são estimativas e não substituem uma avaliação individual.
+As necessidades energéticas usam Mifflin–St Jeor × fator de atividade; a proteína por kg conforme objetivo e atividade; os cardápios são montados a partir de modelos fixos sobre uma base de 66 alimentos e ajustados à meta. Os valores são estimativas e não substituem uma avaliação individual.
 
 ## Apoio
 
