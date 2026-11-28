@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.4 — 2026-11-28
+
+- 15 new meal templates (oat/yogurt bowls, carrot-cake oats, carrot pancakes, corn-tortilla chicken, burger, green-sauce pasta, pumpkin–broccoli soup) and 5 new foods (strawberries, mango, cocoa, honey, corn tortilla), inspired by public recipes on Bogdan Târziu’s (BT FIT) blog; quantities adapted, nutrition computed from the app’s own database; credit added in the Plan tab and Sources. Honey is excluded for vegan diets. Alex Valah’s recipes are not public, so none were used.
+
 ## 1.1.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii
