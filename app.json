@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "farfuria",
   "name": "FARFURIA — dietetician digital",
-  "version": "1.1.4",
-  "updated": "2026-11-28",
+  "version": "1.1.5",
+  "updated": "2026-11-29",
   "description": "FARFURIA — offline digital dietitian: personalised calories, macros, 7-day meal plan and food diary. MIT, trade-free, no tracking.",
   "egress": [],
   "permissions": [
@@ -13,8 +13,8 @@
   "storageKeys": [
     "farfuria."
   ],
-  "sizeBytes": 515010,
-  "sha256": "0770c1d0f4436298151650cce3dfa857303e3600f445710ed83b087b5f8b293e",
+  "sizeBytes": 530547,
+  "sha256": "a72d2ea4d1701975e33f80b43e99ee4c87e25068d64a033fb789918fde1b3166",
   "csp": {
     "present": true,
     "directives": {
@@ -53,6 +53,7 @@
       "view",
       "a11y",
       "share",
+      "ux",
       "label",
       "bundle"
     ]
@@ -66,6 +67,7 @@
       "view",
       "a11y",
       "share",
+      "ux",
       "label",
       "bundle"
     ]

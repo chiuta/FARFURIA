@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.5 — 2026-11-29
+
+- Accessibility: the shared comfort module `ux` of fff-kit is added (touch targets of at least 44 px on touch screens, text fields of at least 16 px so iOS does not zoom on focus, no 300 ms tap delay, visible pressed state, smooth scrolling that respects reduced motion, `/` to focus the search field). No change to the food data or to any nutrition content. It can be turned off with `?noux=1`.
+
 ## 1.1.4 — 2026-11-28
 
 - 15 new meal templates (oat/yogurt bowls, carrot-cake oats, carrot pancakes, corn-tortilla chicken, burger, green-sauce pasta, pumpkin–broccoli soup) and 5 new foods (strawberries, mango, cocoa, honey, corn tortilla), inspired by public recipes on Bogdan Târziu’s (BT FIT) blog; quantities adapted, nutrition computed from the app’s own database; credit added in the Plan tab and Sources. Honey is excluded for vegan diets. Alex Valah’s recipes are not public, so none were used.
