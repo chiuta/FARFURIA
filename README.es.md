@@ -6,7 +6,7 @@ Un dietista digital gratuito: calorías, macronutrientes y menús personalizados
 
 **[Abrir la aplicación →](https://chiuta.github.io/farfuria/)**
 
-_Versión: 1.1.3 · Última actualización: 2026-11-20_
+_Versión: 1.1.5 · Última actualización: 2026-11-30_
 
 ## Funciones
 

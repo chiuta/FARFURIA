@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.5 — 2026-11-30
+
+fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.
+
 ## 1.1.4 — 2026-11-28
 
 - 15 new meal templates (oat/yogurt bowls, carrot-cake oats, carrot pancakes, corn-tortilla chicken, burger, green-sauce pasta, pumpkin–broccoli soup) and 5 new foods (strawberries, mango, cocoa, honey, corn tortilla), inspired by public recipes on Bogdan Târziu’s (BT FIT) blog; quantities adapted, nutrition computed from the app’s own database; credit added in the Plan tab and Sources. Honey is excluded for vegan diets. Alex Valah’s recipes are not public, so none were used.
