@@ -52,4 +52,4 @@ Dacă îți este de folos, poți să [îmi oferi o cafea](https://buymeacoffee.c
 
 ## Licență
 
-MIT © Alexandru-Ionuț Chiuță (Alexio)
+Apache-2.0 © Alexandru-Ionuț Chiuță (Alexio)

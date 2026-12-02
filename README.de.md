@@ -52,4 +52,4 @@ Wenn es nützlich ist, können Sie mir [einen Kaffee spendieren](https://buymeac
 
 ## Lizenz
 
-MIT © Alexandru-Ionuț Chiuță (Alexio)
+Apache-2.0 © Alexandru-Ionuț Chiuță (Alexio)
