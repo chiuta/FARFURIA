@@ -13,8 +13,8 @@
   "storageKeys": [
     "farfuria."
   ],
-  "sizeBytes": 536890,
-  "sha256": "1a2a3deca55f83136b6e77d81b326b199bd7b8303afb8cbd2bc204fc44dd1abf",
+  "sizeBytes": 536918,
+  "sha256": "3a3dbde7acc38020d0b76bd591cfed09d5f19fc8f5c66ac0509e71142f71526c",
   "csp": {
     "present": true,
     "directives": {
