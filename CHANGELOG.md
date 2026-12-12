@@ -3,6 +3,7 @@
 ## 1.1.6 — 2026-12-13
 
 - Reparație: după relicențiere, hash-ul CSP al scriptului principal nu mai corespundea și aplicația nu pornea; hash-urile CSP și `fff-info` au fost recalculate
+- Design: la 320 px lățime, titlul «FARFURIA» din antet nu mai intră sub selectorul de limbă (se suprapuneau 41 px)
 - SEO: `<title>` și descrierea mutate la începutul `<head>`, descrierea este acum în limba paginii (română); adăugate `canonical`, Open Graph/Twitter, JSON-LD `WebApplication`, `meta referrer`, `robots.txt` și `sitemap.xml`
 
 ## 1.1.5 — 2026-11-30
