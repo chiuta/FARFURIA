@@ -6,7 +6,7 @@ Dietetician digital gratuit: recomandări personalizate de calorii, macronutrien
 
 **[Deschide aplicația →](https://chiuta.github.io/farfuria/)**
 
-_Versiune: 1.1.5 · Ultima actualizare: 2026-11-30_
+_Versiune: 1.1.6 · Ultima actualizare: 2026-12-13_
 
 ## Funcții
 
