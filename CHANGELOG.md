@@ -1,5 +1,9 @@
 # Changelog
 
+
+## Unreleased
+- a11y: forced-colors focus ring, no smooth scroll under reduced motion; test tests/a11y-css.test.mjs.
+
 ## 1.1.6 — 2026-12-13
 
 - Reparație: după relicențiere, hash-ul CSP al scriptului principal nu mai corespundea și aplicația nu pornea; hash-urile CSP și `fff-info` au fost recalculate

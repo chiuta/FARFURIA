@@ -13,8 +13,8 @@
   "storageKeys": [
     "farfuria."
   ],
-  "sizeBytes": 538647,
-  "sha256": "e727e305b9b7fe005f3bdda161a2efacb84ae4e9ad642405adc02d014869f1ee",
+  "sizeBytes": 538925,
+  "sha256": "6e15bd822c980a037faacd1e42ff0f58f73cf34b6f01f8d1917b1dbca0641c49",
   "csp": {
     "present": true,
     "directives": {
@@ -58,7 +58,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",
