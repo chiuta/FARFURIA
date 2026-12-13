@@ -1,5 +1,10 @@
 # Changelog
 
+## Neversionat — 2026-12-13 (remedieri P0)
+
+- Avertisment vizibil permanent, sub antet, în toate cele 8 limbi: informații educaționale, trimitere la medic/dietetician autorizat, limitele de siguranță deja aplicate în cod (fără ținte pentru minori, tulburări alimentare, boală renală cronică; fără scădere în greutate în sarcină; niciodată sub 1200 kcal/zi) și 112. Nu au fost adăugate ținte numerice noi.
+- Hash-uri CSP/integritate recalculate.
+
 ## 1.1.6 — 2026-12-13
 
 - Reparație: după relicențiere, hash-ul CSP al scriptului principal nu mai corespundea și aplicația nu pornea; hash-urile CSP și `fff-info` au fost recalculate
