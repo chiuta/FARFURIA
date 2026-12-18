@@ -13,8 +13,8 @@
   "storageKeys": [
     "farfuria."
   ],
-  "sizeBytes": 544069,
-  "sha256": "58441ef612a2717523142a03ad2cc28a51d04e17b451b5c8dbdf69d058c69839",
+  "sizeBytes": 573660,
+  "sha256": "413199c1cfbd6f104f4ccfad7f51af57c0997ead5fc6e9190761aa2f77bb4424",
   "csp": {
     "present": true,
     "directives": {
@@ -54,11 +54,12 @@
       "a11y",
       "share",
       "label",
+      "quality",
       "bundle"
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",
@@ -67,8 +68,20 @@
       "a11y",
       "share",
       "label",
+      "quality",
       "bundle"
     ]
   },
-  "selfSerializing": false
+  "selfSerializing": false,
+  "quality": {
+    "scores": {
+      "perf": 82,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 92
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }
