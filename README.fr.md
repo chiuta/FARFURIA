@@ -6,7 +6,7 @@ Un diététicien numérique gratuit : calories, macronutriments et menus personn
 
 **[Ouvrir l’application →](https://chiuta.github.io/farfuria/)**
 
-_Version : 1.1.6 · Dernière mise à jour : 2026-12-13_
+_Version : 1.2.0 · Dernière mise à jour : 2026-12-26_
 
 ## Fonctionnalités
 

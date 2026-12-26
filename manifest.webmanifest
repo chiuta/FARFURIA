@@ -1,0 +1,36 @@
+{
+  "name": "FARFURIA",
+  "short_name": "FARFURIA",
+  "description": "FARFURIA — dietetician digital offline: calorii și macronutrienți personalizați, plan de mese pe 7 zile și jurnal alimentar. Fără cont, fără urmărire.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "lang": "ro",
+  "background_color": "#f6f4ec",
+  "theme_color": "#2c7a4b",
+  "categories": [
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "x_fff_pwa": 1
+}

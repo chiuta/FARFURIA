@@ -6,7 +6,7 @@ Ein kostenloser digitaler Diätassistent: personalisierte Kalorien-, Makro- und 
 
 **[App öffnen →](https://chiuta.github.io/farfuria/)**
 
-_Version: 1.1.6 · Letzte Aktualisierung: 2026-12-13_
+_Version: 1.2.0 · Letzte Aktualisierung: 2026-12-26_
 
 ## Funktionen
 

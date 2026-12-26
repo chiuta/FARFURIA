@@ -2,29 +2,32 @@
   "schema": 1,
   "slug": "farfuria",
   "name": "FARFURIA — dietetician digital",
-  "version": "1.1.6",
-  "updated": "2026-12-13",
+  "version": "1.2.0",
+  "updated": "2026-12-26",
   "description": "FARFURIA — dietetician digital offline: calorii și macronutrienți personalizați, plan de mese pe 7 zile și jurnal alimentar. Fără cont, fără urmărire.",
   "egress": [],
   "permissions": [
+    "serviceWorker",
     "localStorage",
     "WebGL"
   ],
   "storageKeys": [
     "farfuria."
   ],
-  "sizeBytes": 576596,
-  "sha256": "dd162459287b271b1b0791f921552e28b3e3f66eb3f2839674db5067fc6a16dc",
+  "sizeBytes": 582999,
+  "sha256": "947c4c8fcd3c2765981d5189d095d4e99b5517fbcbdbb7172e751a4396f57781",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×5",
+      "script-src": "sha256×7",
       "style-src": "'unsafe-inline'",
-      "img-src": "data:",
+      "img-src": "'self' data:",
       "base-uri": "'none'",
       "form-action": "'none'",
-      "upgrade-insecure-requests": "''"
+      "upgrade-insecure-requests": "''",
+      "manifest-src": "'self'",
+      "worker-src": "'self'"
     },
     "scriptInline": "hash",
     "connect": "'none'"
@@ -43,8 +46,8 @@
       "de"
     ],
     "pwa": {
-      "manifest": false,
-      "serviceWorker": false
+      "manifest": true,
+      "serviceWorker": true
     },
     "modules": [
       "core",
