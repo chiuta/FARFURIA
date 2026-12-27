@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "farfuria",
   "name": "FARFURIA — dietetician digital",
-  "version": "1.2.0",
-  "updated": "2026-12-26",
+  "version": "1.2.1",
+  "updated": "2026-12-27",
   "description": "FARFURIA — dietetician digital offline: calorii și macronutrienți personalizați, plan de mese pe 7 zile și jurnal alimentar. Fără cont, fără urmărire.",
   "egress": [],
   "permissions": [
@@ -14,8 +14,8 @@
   "storageKeys": [
     "farfuria."
   ],
-  "sizeBytes": 582999,
-  "sha256": "947c4c8fcd3c2765981d5189d095d4e99b5517fbcbdbb7172e751a4396f57781",
+  "sizeBytes": 588394,
+  "sha256": "be946ad783297afe7b7b6e1d7e85849b9adb079ba8252572d6351230613a6ab7",
   "csp": {
     "present": true,
     "directives": {
@@ -62,7 +62,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.3",
+    "version": "1.8.5",
     "modules": [
       "core",
       "store",

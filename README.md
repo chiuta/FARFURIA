@@ -6,7 +6,7 @@ A free digital dietitian: personalized calorie, macro and meal-plan guidance bas
 
 **[Open the app →](https://chiuta.github.io/farfuria/)**
 
-_Version: 1.2.0 · Last updated: 2026-12-26_
+_Version: 1.2.1 · Last updated: 2026-12-27_
 
 ## Features
 
